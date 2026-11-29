@@ -1,7 +1,93 @@
 {
- "online": false,
+ "online": true,
  "address": "147.185.221.217:11163",
- "list": [],
- "rules": {},
- "updated": 1795938864
+ "name": "GINKLE.TOPIA",
+ "map": "de_dust2",
+ "folder": "cstrike",
+ "game": "Counter-Strike: Source",
+ "appid": 240,
+ "players": 13,
+ "maxPlayers": 16,
+ "bots": 12,
+ "password": false,
+ "vac": true,
+ "version": "11003710",
+ "humans": 1,
+ "list": [
+  {
+   "name": "KILL",
+   "score": 2,
+   "time": 74.5
+  },
+  {
+   "name": "entity",
+   "score": 1,
+   "time": 74.5
+  },
+  {
+   "name": "psychopantis",
+   "score": 1,
+   "time": 74.5
+  },
+  {
+   "name": "doctor_kill",
+   "score": 1,
+   "time": 74.5
+  },
+  {
+   "name": "kicklemiester",
+   "score": 1,
+   "time": 74.5
+  },
+  {
+   "name": "txt",
+   "score": 0,
+   "time": 74.5
+  },
+  {
+   "name": "hornswaggler",
+   "score": 0,
+   "time": 74.5
+  },
+  {
+   "name": "billy_mayz",
+   "score": 0,
+   "time": 74.5
+  },
+  {
+   "name": "spycrab_dot_com",
+   "score": 0,
+   "time": 74.5
+  },
+  {
+   "name": "disablevizard",
+   "score": 0,
+   "time": 74.5
+  },
+  {
+   "name": "sloppi",
+   "score": 0,
+   "time": 74.5
+  },
+  {
+   "name": "FATHER_HOG",
+   "score": 0,
+   "time": 74.5
+  },
+  {
+   "name": "",
+   "score": 0,
+   "time": 4.5
+  }
+ ],
+ "rules": {
+  "mp_timelimit": "0",
+  "mp_friendlyfire": "0",
+  "sv_alltalk": "0",
+  "mp_roundtime": "9",
+  "mp_freezetime": "0",
+  "mp_c4timer": "45",
+  "sv_gravity": "800"
+ },
+ "updated": 1795938926
 }
