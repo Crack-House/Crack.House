@@ -8,71 +8,71 @@
  "appid": 240,
  "players": 12,
  "maxPlayers": 16,
- "bots": 11,
+ "bots": 12,
  "password": false,
  "vac": true,
  "version": "11003710",
- "humans": 1,
+ "humans": 0,
  "list": [
   {
-   "name": "GinkleJeff",
-   "score": 90,
-   "time": 1547.8
-  },
-  {
-   "name": "doctor_kill",
-   "score": 44,
-   "time": 1617.9
-  },
-  {
-   "name": "psychopantis",
-   "score": 39,
-   "time": 1617.9
-  },
-  {
-   "name": "KILL",
-   "score": 37,
-   "time": 1617.9
-  },
-  {
-   "name": "sloppi",
-   "score": 37,
-   "time": 1617.9
-  },
-  {
-   "name": "FATHER_HOG",
-   "score": 35,
-   "time": 1617.9
-  },
-  {
    "name": "disablevizard",
-   "score": 34,
-   "time": 1617.9
-  },
-  {
-   "name": "kicklemiester",
-   "score": 34,
-   "time": 1617.9
+   "score": 0,
+   "time": 1679.7
   },
   {
    "name": "spycrab_dot_com",
-   "score": 28,
-   "time": 1617.9
+   "score": 0,
+   "time": 1679.7
+  },
+  {
+   "name": "kicklemiester",
+   "score": 0,
+   "time": 1679.7
+  },
+  {
+   "name": "doctor_kill",
+   "score": 0,
+   "time": 1679.7
   },
   {
    "name": "billy_mayz",
-   "score": 22,
-   "time": 1617.9
+   "score": 0,
+   "time": 1679.7
+  },
+  {
+   "name": "psychopantis",
+   "score": 0,
+   "time": 1679.7
   },
   {
    "name": "txt",
-   "score": 18,
-   "time": 1617.9
+   "score": 0,
+   "time": 1679.7
+  },
+  {
+   "name": "FATHER_HOG",
+   "score": 0,
+   "time": 1679.7
+  },
+  {
+   "name": "hornswaggler",
+   "score": 0,
+   "time": 1679.7
+  },
+  {
+   "name": "saucy_steven",
+   "score": 0,
+   "time": 1679.7
   },
   {
    "name": "entity",
-   "score": 17,
-   "time": 1617.9
+   "score": 0,
+   "time": 1679.7
+  },
+  {
+   "name": "KILL",
+   "score": 0,
+   "time": 1679.7
   }
  ],
  "rules": {
@@ -84,5 +84,5 @@
   "mp_c4timer": "45",
   "sv_gravity": "800"
  },
- "updated": 1795940469
+ "updated": 1795940531
 }
