@@ -16,63 +16,63 @@
  "list": [
   {
    "name": "hornswaggler",
-   "score": 587,
-   "time": 22088.1
+   "score": 590,
+   "time": 22149.8
   },
   {
    "name": "disablevizard",
-   "score": 564,
-   "time": 22088.1
+   "score": 568,
+   "time": 22149.8
   },
   {
    "name": "saucy_steven",
-   "score": 526,
-   "time": 22088.1
+   "score": 528,
+   "time": 22149.8
   },
   {
    "name": "psychopantis",
-   "score": 437,
-   "time": 22088.1
+   "score": 438,
+   "time": 22149.8
   },
   {
    "name": "FATHER_HOG",
-   "score": 416,
-   "time": 22088.1
+   "score": 418,
+   "time": 22149.8
   },
   {
    "name": "billy_mayz",
-   "score": 402,
-   "time": 22088.1
+   "score": 403,
+   "time": 22149.8
   },
   {
    "name": "KILL",
-   "score": 396,
-   "time": 22088.1
+   "score": 398,
+   "time": 22149.8
   },
   {
    "name": "spycrab_dot_com",
-   "score": 358,
-   "time": 22088.1
+   "score": 359,
+   "time": 22149.8
   },
   {
    "name": "kicklemiester",
-   "score": 338,
-   "time": 22088.1
+   "score": 339,
+   "time": 22149.8
   },
   {
    "name": "entity",
    "score": 328,
-   "time": 22088.1
+   "time": 22149.8
   },
   {
    "name": "txt",
    "score": 299,
-   "time": 22088.1
+   "time": 22149.8
   },
   {
    "name": "doctor_kill",
-   "score": 264,
-   "time": 22088.1
+   "score": 265,
+   "time": 22149.8
   }
  ],
  "rules": {
@@ -84,5 +84,5 @@
   "mp_c4timer": "45",
   "sv_gravity": "800"
  },
- "updated": 1795960939
+ "updated": 1795961001
 }
